@@ -7,10 +7,11 @@
  const curtain=document.querySelector('.entrance')
  let open=false
  try{
-    open=!sessionStorage.getItem('lit')&&(!location.hash||location.hash==='#home')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.visibilityState==='visible'
+    open=!html.dataset.ticket&&!sessionStorage.getItem('lit')&&(!location.hash||location.hash==='#home')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.visibilityState==='visible'
     if(open)sessionStorage.setItem('lit','1')
  }catch{}
  if(!open){curtain.remove();return}
+ for(const bit of curtain.querySelectorAll('[data-foil]'))bit.src=bit.dataset.foil
  const loom=document.getElementById('loom')
  const withGL=!!loom?.prepared&&!!loom.screen
  html.classList.add('printing-plate')
