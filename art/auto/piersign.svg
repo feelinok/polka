@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 780 209" width="780" height="209">
+<defs>
+ <path id="losL" d="M39 98C3 100 4 64 29 35Q60 0 105 8C138 15 100 75 55 103L42 130Q138 124 254 174L232 189C168 160 91 145 43 149C19 152 2 147 7 130L30 96ZM61 85C91 67 114 23 101 24C67 25 15 80 47 74Z" fill-rule="evenodd"/>
+ <path id="losO" d="M71 71C81 92 61 145 24 145C-9 144 -5 109 8 87C22 62 53 43 64 65Q72 62 71 71ZM46 78C29 83 9 134 32 127C42 124 50 106 52 95Q43 92 46 78Z" fill-rule="evenodd"/>
+ <path id="losS" d="M2 116C7 113 14 119 20 126C38 121 33 106 37 92C28 103 11 117 2 123L-3 114C12 106 35 80 40 69Q50 53 69 58L63 82C58 100 77 124 45 136C57 137 72 125 77 119L79 129C62 148 34 145 22 145Q-6 146 2 116Z"/>
+ <path id="bigS" d="M68 87C18 69 25 51 41 32C59 11 145 -5 152 27C154 41 125 64 109 63L97 51C111 46 129 31 121 30C103 26 47 43 72 51C106 63 148 72 126 108C99 151 0 168 1 119Q11 79 63 91L65 102C40 102 7 128 41 125C74 120 118 98 68 87Z"/>
+ <path id="losA" fill-rule="evenodd" d="M60 68L66 56L86 59C81 75 70 99 65 119Q61 136 88 108L90 117C79 135 46 161 42 133C0 168 -12 126 15 86C29 63 54 51 60 68ZM53 82C42 73 15 123 26 126Q42 130 53 82Z"/>
+ <path id="losN" d="M1 140L26 65Q41 60 49 66L45 80C75 54 93 52 88 77L74 118Q70 135 98 107L99 118Q67 160 50 138C46 128 64 90 60 89C48 86 29 124 24 145Z"/>
+ <path id="losT" d="M12 72L-3 72L0 60L21 57L31 25L59 21L44 55L71 54L66 68L40 70L23 118C19 132 44 117 53 106L55 116C32 146 -4 157 -3 130Q-2 118 12 72Z"/>
+ <g id="pier" fill-rule="evenodd" stroke-linejoin="round">
+  <use xlink:href="#losL" x="4"/>
+  <use xlink:href="#losO" x="87" y="-20"/>
+  <path d="M139 53Q157 73 174 46L175 60Q155 84 135 61Z"/>
+  <use xlink:href="#losS" x="147" y="-20"/>
+  <use xlink:href="#bigS" x="225"/>
+  <use xlink:href="#losA" x="356"/>
+  <use xlink:href="#losN" x="427"/>
+  <use xlink:href="#losT" x="517"/>
+  <use xlink:href="#losO" x="562"/>
+  <path d="M614 73Q636 93 656 66L655 80Q629 104 606 83Z"/>
+  <use xlink:href="#losS" x="624"/>
+  <path d="M216 179C335 149 554 146 705 151L687 169C521 156 341 168 228 189Z"/>
+ </g>
+ <linearGradient id="ink" y2="100%" x2="4%"><stop stop-color="#ff4423"/><stop offset=".64" stop-color="#ce0812"/><stop offset="1" stop-color="#860b16"/></linearGradient>
+</defs>
+<g transform="translate(18 26)skewY(-3)scale(1.04 .92)">
+ <use xlink:href="#pier" x="7" y="11" fill="#14414a" stroke="#14414a" stroke-width="9"/>
+ <use xlink:href="#pier" fill="#fff1cc" stroke="#fff1cc" stroke-width="9"/>
+ <use xlink:href="#pier" fill="#ed2c1e"/>
+</g></svg>
